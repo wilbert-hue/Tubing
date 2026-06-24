@@ -1472,9 +1472,9 @@ export async function processJsonDataAsync(
     
     // Build metadata
     const metadata: Metadata = {
-      market_name: 'Normothermic Machine Perfusion Market',
+      market_name: 'U.S. Clostridium Difficile Testing Market',
       market_type: 'Market Analysis',
-      industry: 'Healthcare & Pharmaceuticals',
+      industry: 'Healthcare & Life Sciences',
       years: allYears,
       start_year: startYear,
       base_year: baseYear,
@@ -1483,7 +1483,7 @@ export async function processJsonDataAsync(
       forecast_years: allYears.filter(y => y > historicalEndYear),
       currency: 'USD',
       value_unit: 'Million',
-      volume_unit: 'Million Units',
+      volume_unit: 'Units',
       has_value: valueRecords.length > 0,
       has_volume: volumeRecords.length > 0,
     }

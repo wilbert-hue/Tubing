@@ -1,63 +1,147 @@
 {
-  "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+  "U.S.": {
+    "By Product / Assay Format": {
+      "Assay Kits and Reagents": {
+        "Combined GDH + Toxin A/B Rapid Tests": {},
+        "Multiplex Gastrointestinal Panels": {},
+        "Reflex Testing Kits and Algorithm-Based Panels": {},
+        "Standalone C. difficile Molecular Assays": {},
+        "Standalone C. difficile Toxin A/B Immunoassays": {},
+        "Standalone GDH Antigen Tests": {}
+      },
+      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Testing Technology": {
+      "Molecular / NAAT Testing": {},
+      "Immunoassay / EIA Testing": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
-    },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Testing Setting / Clinical Location": {
+      "Hospitals": {},
+      "Commercial and Reference Laboratories": {},
+      "Long-Term Care and Skilled Nursing Facilities": {},
+      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
     },
     "By Region": {
-      "North America": {
-        "U.S.": {},
-        "Canada": {}
+      "Northeast": {},
+      "Southeast": {},
+      "Midwest": {},
+      "Southwest": {},
+      "West": {}
+    }
+  },
+  "Northeast": {
+    "By Product / Assay Format": {
+      "Assay Kits and Reagents": {
+        "Combined GDH + Toxin A/B Rapid Tests": {},
+        "Multiplex Gastrointestinal Panels": {},
+        "Reflex Testing Kits and Algorithm-Based Panels": {},
+        "Standalone C. difficile Molecular Assays": {},
+        "Standalone C. difficile Toxin A/B Immunoassays": {},
+        "Standalone GDH Antigen Tests": {}
       },
-      "Europe": {
-        "U.K.": {},
-        "Germany": {},
-        "Italy": {},
-        "France": {},
-        "Spain": {},
-        "Russia": {},
-        "Rest of Europe": {}
+      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+    },
+    "By Testing Technology": {
+      "Molecular / NAAT Testing": {},
+      "Immunoassay / EIA Testing": {}
+    },
+    "By Testing Setting / Clinical Location": {
+      "Hospitals": {},
+      "Commercial and Reference Laboratories": {},
+      "Long-Term Care and Skilled Nursing Facilities": {},
+      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    }
+  },
+  "Southeast": {
+    "By Product / Assay Format": {
+      "Assay Kits and Reagents": {
+        "Combined GDH + Toxin A/B Rapid Tests": {},
+        "Multiplex Gastrointestinal Panels": {},
+        "Reflex Testing Kits and Algorithm-Based Panels": {},
+        "Standalone C. difficile Molecular Assays": {},
+        "Standalone C. difficile Toxin A/B Immunoassays": {},
+        "Standalone GDH Antigen Tests": {}
       },
-      "Asia Pacific": {
-        "China": {},
-        "India": {},
-        "Japan": {},
-        "South Korea": {},
-        "ASEAN": {},
-        "Australia": {},
-        "Rest of Asia Pacific": {}
+      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+    },
+    "By Testing Technology": {
+      "Molecular / NAAT Testing": {},
+      "Immunoassay / EIA Testing": {}
+    },
+    "By Testing Setting / Clinical Location": {
+      "Hospitals": {},
+      "Commercial and Reference Laboratories": {},
+      "Long-Term Care and Skilled Nursing Facilities": {},
+      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    }
+  },
+  "Midwest": {
+    "By Product / Assay Format": {
+      "Assay Kits and Reagents": {
+        "Combined GDH + Toxin A/B Rapid Tests": {},
+        "Multiplex Gastrointestinal Panels": {},
+        "Reflex Testing Kits and Algorithm-Based Panels": {},
+        "Standalone C. difficile Molecular Assays": {},
+        "Standalone C. difficile Toxin A/B Immunoassays": {},
+        "Standalone GDH Antigen Tests": {}
       },
-      "Latin America": {
-        "Brazil": {},
-        "Argentina": {},
-        "Mexico": {},
-        "Rest of Latin America": {}
+      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+    },
+    "By Testing Technology": {
+      "Molecular / NAAT Testing": {},
+      "Immunoassay / EIA Testing": {}
+    },
+    "By Testing Setting / Clinical Location": {
+      "Hospitals": {},
+      "Commercial and Reference Laboratories": {},
+      "Long-Term Care and Skilled Nursing Facilities": {},
+      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    }
+  },
+  "Southwest": {
+    "By Product / Assay Format": {
+      "Assay Kits and Reagents": {
+        "Combined GDH + Toxin A/B Rapid Tests": {},
+        "Multiplex Gastrointestinal Panels": {},
+        "Reflex Testing Kits and Algorithm-Based Panels": {},
+        "Standalone C. difficile Molecular Assays": {},
+        "Standalone C. difficile Toxin A/B Immunoassays": {},
+        "Standalone GDH Antigen Tests": {}
       },
-      "Middle East & Africa": {
-        "GCC": {},
-        "South Africa": {},
-        "Rest of Middle East & Africa": {}
-      }
+      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+    },
+    "By Testing Technology": {
+      "Molecular / NAAT Testing": {},
+      "Immunoassay / EIA Testing": {}
+    },
+    "By Testing Setting / Clinical Location": {
+      "Hospitals": {},
+      "Commercial and Reference Laboratories": {},
+      "Long-Term Care and Skilled Nursing Facilities": {},
+      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    }
+  },
+  "West": {
+    "By Product / Assay Format": {
+      "Assay Kits and Reagents": {
+        "Combined GDH + Toxin A/B Rapid Tests": {},
+        "Multiplex Gastrointestinal Panels": {},
+        "Reflex Testing Kits and Algorithm-Based Panels": {},
+        "Standalone C. difficile Molecular Assays": {},
+        "Standalone C. difficile Toxin A/B Immunoassays": {},
+        "Standalone GDH Antigen Tests": {}
+      },
+      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+    },
+    "By Testing Technology": {
+      "Molecular / NAAT Testing": {},
+      "Immunoassay / EIA Testing": {}
+    },
+    "By Testing Setting / Clinical Location": {
+      "Hospitals": {},
+      "Commercial and Reference Laboratories": {},
+      "Long-Term Care and Skilled Nursing Facilities": {},
+      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
     }
   }
 }
