@@ -1,25 +1,37 @@
 {
   "U.S.": {
-    "By Product / Assay Format": {
-      "Assay Kits and Reagents": {
-        "Combined GDH + Toxin A/B Rapid Tests": {},
-        "Multiplex Gastrointestinal Panels": {},
-        "Reflex Testing Kits and Algorithm-Based Panels": {},
-        "Standalone C. difficile Molecular Assays": {},
-        "Standalone C. difficile Toxin A/B Immunoassays": {},
-        "Standalone GDH Antigen Tests": {}
+    "By Product Type / Tube Form": {
+      "Hypodermic & Needle Tubing": {},
+      "Hypotubes / Metal Shafts/Catheter Shafts": {},
+      "Others (Surgical Instrument Tubing & Others)": {}
+    },
+    "By Material Type": {
+      "Stainless Steel Tubing": {
+        "304 / 304L Stainless Steel": {},
+        "316 / 316L / 316LVM Stainless Steel": {},
+        "17-7 PH Stainless Steel": {},
+        "17-4 PH Stainless Steel": {},
+        "Others (321, 347 & Others)": {}
       },
-      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+      "Nitinol Tubing": {},
+      "Titanium & Titanium Alloy Tubing": {},
+      "Aluminum Tubing": {},
+      "Others (Precious Metal / Specialty Alloy Tubing i.e. Platinum, Cobalt-Chromium Alloys & Others)": {}
     },
-    "By Testing Technology": {
-      "Molecular / NAAT Testing": {},
-      "Immunoassay / EIA Testing": {}
+    "By Application": {
+      "Cardiology & Vascular Intervention": {},
+      "Neurology & Neurovascular Devices": {},
+      "Drug Delivery & Injection Devices": {},
+      "Diagnostic & Biopsy Devices": {},
+      "Endoscopy & Laparoscopy Devices": {},
+      "Robotic Surgery & Minimally Invasive Surgery Devices": {},
+      "Sports/Orthopedics Devices": {},
+      "Others (Dental, Ophthalmic Devices & Others)": {}
     },
-    "By Testing Setting / Clinical Location": {
-      "Hospitals": {},
-      "Commercial and Reference Laboratories": {},
-      "Long-Term Care and Skilled Nursing Facilities": {},
-      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    "By End User": {
+      "Medical Device OEMs": {},
+      "Medical Device Contract Manufacturers / CDMOs": {},
+      "Others (Academics & Research Institutes & Others)": {}
     },
     "By Region": {
       "Northeast": {},
@@ -30,118 +42,178 @@
     }
   },
   "Northeast": {
-    "By Product / Assay Format": {
-      "Assay Kits and Reagents": {
-        "Combined GDH + Toxin A/B Rapid Tests": {},
-        "Multiplex Gastrointestinal Panels": {},
-        "Reflex Testing Kits and Algorithm-Based Panels": {},
-        "Standalone C. difficile Molecular Assays": {},
-        "Standalone C. difficile Toxin A/B Immunoassays": {},
-        "Standalone GDH Antigen Tests": {}
+    "By Product Type / Tube Form": {
+      "Hypodermic & Needle Tubing": {},
+      "Hypotubes / Metal Shafts/Catheter Shafts": {},
+      "Others (Surgical Instrument Tubing & Others)": {}
+    },
+    "By Material Type": {
+      "Stainless Steel Tubing": {
+        "304 / 304L Stainless Steel": {},
+        "316 / 316L / 316LVM Stainless Steel": {},
+        "17-7 PH Stainless Steel": {},
+        "17-4 PH Stainless Steel": {},
+        "Others (321, 347 & Others)": {}
       },
-      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+      "Nitinol Tubing": {},
+      "Titanium & Titanium Alloy Tubing": {},
+      "Aluminum Tubing": {},
+      "Others (Precious Metal / Specialty Alloy Tubing i.e. Platinum, Cobalt-Chromium Alloys & Others)": {}
     },
-    "By Testing Technology": {
-      "Molecular / NAAT Testing": {},
-      "Immunoassay / EIA Testing": {}
+    "By Application": {
+      "Cardiology & Vascular Intervention": {},
+      "Neurology & Neurovascular Devices": {},
+      "Drug Delivery & Injection Devices": {},
+      "Diagnostic & Biopsy Devices": {},
+      "Endoscopy & Laparoscopy Devices": {},
+      "Robotic Surgery & Minimally Invasive Surgery Devices": {},
+      "Sports/Orthopedics Devices": {},
+      "Others (Dental, Ophthalmic Devices & Others)": {}
     },
-    "By Testing Setting / Clinical Location": {
-      "Hospitals": {},
-      "Commercial and Reference Laboratories": {},
-      "Long-Term Care and Skilled Nursing Facilities": {},
-      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    "By End User": {
+      "Medical Device OEMs": {},
+      "Medical Device Contract Manufacturers / CDMOs": {},
+      "Others (Academics & Research Institutes & Others)": {}
     }
   },
   "Southeast": {
-    "By Product / Assay Format": {
-      "Assay Kits and Reagents": {
-        "Combined GDH + Toxin A/B Rapid Tests": {},
-        "Multiplex Gastrointestinal Panels": {},
-        "Reflex Testing Kits and Algorithm-Based Panels": {},
-        "Standalone C. difficile Molecular Assays": {},
-        "Standalone C. difficile Toxin A/B Immunoassays": {},
-        "Standalone GDH Antigen Tests": {}
+    "By Product Type / Tube Form": {
+      "Hypodermic & Needle Tubing": {},
+      "Hypotubes / Metal Shafts/Catheter Shafts": {},
+      "Others (Surgical Instrument Tubing & Others)": {}
+    },
+    "By Material Type": {
+      "Stainless Steel Tubing": {
+        "304 / 304L Stainless Steel": {},
+        "316 / 316L / 316LVM Stainless Steel": {},
+        "17-7 PH Stainless Steel": {},
+        "17-4 PH Stainless Steel": {},
+        "Others (321, 347 & Others)": {}
       },
-      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+      "Nitinol Tubing": {},
+      "Titanium & Titanium Alloy Tubing": {},
+      "Aluminum Tubing": {},
+      "Others (Precious Metal / Specialty Alloy Tubing i.e. Platinum, Cobalt-Chromium Alloys & Others)": {}
     },
-    "By Testing Technology": {
-      "Molecular / NAAT Testing": {},
-      "Immunoassay / EIA Testing": {}
+    "By Application": {
+      "Cardiology & Vascular Intervention": {},
+      "Neurology & Neurovascular Devices": {},
+      "Drug Delivery & Injection Devices": {},
+      "Diagnostic & Biopsy Devices": {},
+      "Endoscopy & Laparoscopy Devices": {},
+      "Robotic Surgery & Minimally Invasive Surgery Devices": {},
+      "Sports/Orthopedics Devices": {},
+      "Others (Dental, Ophthalmic Devices & Others)": {}
     },
-    "By Testing Setting / Clinical Location": {
-      "Hospitals": {},
-      "Commercial and Reference Laboratories": {},
-      "Long-Term Care and Skilled Nursing Facilities": {},
-      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    "By End User": {
+      "Medical Device OEMs": {},
+      "Medical Device Contract Manufacturers / CDMOs": {},
+      "Others (Academics & Research Institutes & Others)": {}
     }
   },
   "Midwest": {
-    "By Product / Assay Format": {
-      "Assay Kits and Reagents": {
-        "Combined GDH + Toxin A/B Rapid Tests": {},
-        "Multiplex Gastrointestinal Panels": {},
-        "Reflex Testing Kits and Algorithm-Based Panels": {},
-        "Standalone C. difficile Molecular Assays": {},
-        "Standalone C. difficile Toxin A/B Immunoassays": {},
-        "Standalone GDH Antigen Tests": {}
+    "By Product Type / Tube Form": {
+      "Hypodermic & Needle Tubing": {},
+      "Hypotubes / Metal Shafts/Catheter Shafts": {},
+      "Others (Surgical Instrument Tubing & Others)": {}
+    },
+    "By Material Type": {
+      "Stainless Steel Tubing": {
+        "304 / 304L Stainless Steel": {},
+        "316 / 316L / 316LVM Stainless Steel": {},
+        "17-7 PH Stainless Steel": {},
+        "17-4 PH Stainless Steel": {},
+        "Others (321, 347 & Others)": {}
       },
-      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+      "Nitinol Tubing": {},
+      "Titanium & Titanium Alloy Tubing": {},
+      "Aluminum Tubing": {},
+      "Others (Precious Metal / Specialty Alloy Tubing i.e. Platinum, Cobalt-Chromium Alloys & Others)": {}
     },
-    "By Testing Technology": {
-      "Molecular / NAAT Testing": {},
-      "Immunoassay / EIA Testing": {}
+    "By Application": {
+      "Cardiology & Vascular Intervention": {},
+      "Neurology & Neurovascular Devices": {},
+      "Drug Delivery & Injection Devices": {},
+      "Diagnostic & Biopsy Devices": {},
+      "Endoscopy & Laparoscopy Devices": {},
+      "Robotic Surgery & Minimally Invasive Surgery Devices": {},
+      "Sports/Orthopedics Devices": {},
+      "Others (Dental, Ophthalmic Devices & Others)": {}
     },
-    "By Testing Setting / Clinical Location": {
-      "Hospitals": {},
-      "Commercial and Reference Laboratories": {},
-      "Long-Term Care and Skilled Nursing Facilities": {},
-      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    "By End User": {
+      "Medical Device OEMs": {},
+      "Medical Device Contract Manufacturers / CDMOs": {},
+      "Others (Academics & Research Institutes & Others)": {}
     }
   },
   "Southwest": {
-    "By Product / Assay Format": {
-      "Assay Kits and Reagents": {
-        "Combined GDH + Toxin A/B Rapid Tests": {},
-        "Multiplex Gastrointestinal Panels": {},
-        "Reflex Testing Kits and Algorithm-Based Panels": {},
-        "Standalone C. difficile Molecular Assays": {},
-        "Standalone C. difficile Toxin A/B Immunoassays": {},
-        "Standalone GDH Antigen Tests": {}
+    "By Product Type / Tube Form": {
+      "Hypodermic & Needle Tubing": {},
+      "Hypotubes / Metal Shafts/Catheter Shafts": {},
+      "Others (Surgical Instrument Tubing & Others)": {}
+    },
+    "By Material Type": {
+      "Stainless Steel Tubing": {
+        "304 / 304L Stainless Steel": {},
+        "316 / 316L / 316LVM Stainless Steel": {},
+        "17-7 PH Stainless Steel": {},
+        "17-4 PH Stainless Steel": {},
+        "Others (321, 347 & Others)": {}
       },
-      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+      "Nitinol Tubing": {},
+      "Titanium & Titanium Alloy Tubing": {},
+      "Aluminum Tubing": {},
+      "Others (Precious Metal / Specialty Alloy Tubing i.e. Platinum, Cobalt-Chromium Alloys & Others)": {}
     },
-    "By Testing Technology": {
-      "Molecular / NAAT Testing": {},
-      "Immunoassay / EIA Testing": {}
+    "By Application": {
+      "Cardiology & Vascular Intervention": {},
+      "Neurology & Neurovascular Devices": {},
+      "Drug Delivery & Injection Devices": {},
+      "Diagnostic & Biopsy Devices": {},
+      "Endoscopy & Laparoscopy Devices": {},
+      "Robotic Surgery & Minimally Invasive Surgery Devices": {},
+      "Sports/Orthopedics Devices": {},
+      "Others (Dental, Ophthalmic Devices & Others)": {}
     },
-    "By Testing Setting / Clinical Location": {
-      "Hospitals": {},
-      "Commercial and Reference Laboratories": {},
-      "Long-Term Care and Skilled Nursing Facilities": {},
-      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    "By End User": {
+      "Medical Device OEMs": {},
+      "Medical Device Contract Manufacturers / CDMOs": {},
+      "Others (Academics & Research Institutes & Others)": {}
     }
   },
   "West": {
-    "By Product / Assay Format": {
-      "Assay Kits and Reagents": {
-        "Combined GDH + Toxin A/B Rapid Tests": {},
-        "Multiplex Gastrointestinal Panels": {},
-        "Reflex Testing Kits and Algorithm-Based Panels": {},
-        "Standalone C. difficile Molecular Assays": {},
-        "Standalone C. difficile Toxin A/B Immunoassays": {},
-        "Standalone GDH Antigen Tests": {}
+    "By Product Type / Tube Form": {
+      "Hypodermic & Needle Tubing": {},
+      "Hypotubes / Metal Shafts/Catheter Shafts": {},
+      "Others (Surgical Instrument Tubing & Others)": {}
+    },
+    "By Material Type": {
+      "Stainless Steel Tubing": {
+        "304 / 304L Stainless Steel": {},
+        "316 / 316L / 316LVM Stainless Steel": {},
+        "17-7 PH Stainless Steel": {},
+        "17-4 PH Stainless Steel": {},
+        "Others (321, 347 & Others)": {}
       },
-      "Instruments (Analyzers, Controls, Calibrators, Consumables, Sample Preparation Products, etc.)": {}
+      "Nitinol Tubing": {},
+      "Titanium & Titanium Alloy Tubing": {},
+      "Aluminum Tubing": {},
+      "Others (Precious Metal / Specialty Alloy Tubing i.e. Platinum, Cobalt-Chromium Alloys & Others)": {}
     },
-    "By Testing Technology": {
-      "Molecular / NAAT Testing": {},
-      "Immunoassay / EIA Testing": {}
+    "By Application": {
+      "Cardiology & Vascular Intervention": {},
+      "Neurology & Neurovascular Devices": {},
+      "Drug Delivery & Injection Devices": {},
+      "Diagnostic & Biopsy Devices": {},
+      "Endoscopy & Laparoscopy Devices": {},
+      "Robotic Surgery & Minimally Invasive Surgery Devices": {},
+      "Sports/Orthopedics Devices": {},
+      "Others (Dental, Ophthalmic Devices & Others)": {}
     },
-    "By Testing Setting / Clinical Location": {
-      "Hospitals": {},
-      "Commercial and Reference Laboratories": {},
-      "Long-Term Care and Skilled Nursing Facilities": {},
-      "Others (Outpatient and Physician Referred Testing Settings, Academic Medical Centers & Public Health Laboratories, etc.)": {}
+    "By End User": {
+      "Medical Device OEMs": {},
+      "Medical Device Contract Manufacturers / CDMOs": {},
+      "Others (Academics & Research Institutes & Others)": {}
     }
   }
 }

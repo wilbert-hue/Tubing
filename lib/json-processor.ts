@@ -1472,9 +1472,9 @@ export async function processJsonDataAsync(
     
     // Build metadata
     const metadata: Metadata = {
-      market_name: 'U.S. Clostridium Difficile Testing Market',
+      market_name: 'Medical Metal Tubing Market',
       market_type: 'Market Analysis',
-      industry: 'Healthcare & Life Sciences',
+      industry: 'Medical Devices & Healthcare',
       years: allYears,
       start_year: startYear,
       base_year: baseYear,
